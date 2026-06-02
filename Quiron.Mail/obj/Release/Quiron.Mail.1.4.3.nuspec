@@ -13,11 +13,12 @@
     <releaseNotes>To resolve a vulnerability issue in version 3.2.0 of the 'MimeKit' package.</releaseNotes>
     <copyright>MIT</copyright>
     <tags>quiron,mail</tags>
-    <repository type="git" url="https://github.com/EliasRMJ/Quiron.Mail" commit="85aaa483c962d891f9dd3a38b421af7b9e2d3261" />
+    <repository type="git" url="https://github.com/EliasRMJ/Quiron.Mail" commit="852b3bdb6d9b5ebbba2444d70ae44aa2975c01bc" />
     <dependencies>
       <group targetFramework="net10.0">
-        <dependency id="Microsoft.Extensions.Configuration.Abstractions" version="10.0.2" exclude="Build,Analyzers" />
-        <dependency id="MimeKit" version="4.14.0" exclude="Build,Analyzers" />
+        <dependency id="MailKit" version="4.17.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Configuration.Abstractions" version="10.0.8" exclude="Build,Analyzers" />
+        <dependency id="MimeKit" version="4.17.0" exclude="Build,Analyzers" />
         <dependency id="NETCore.MailKit" version="2.1.0" exclude="Build,Analyzers" />
       </group>
     </dependencies>
