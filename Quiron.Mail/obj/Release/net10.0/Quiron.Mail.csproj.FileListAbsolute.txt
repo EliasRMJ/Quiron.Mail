@@ -11,3 +11,4 @@ C:\Meus Projetos GUI\SGS V_W\Quiron.Mail\Quiron.Mail\obj\Release\net10.0\Quiron.
 C:\Meus Projetos GUI\SGS V_W\Quiron.Mail\Quiron.Mail\obj\Release\net10.0\refint\Quiron.Mail.dll
 C:\Meus Projetos GUI\SGS V_W\Quiron.Mail\Quiron.Mail\obj\Release\net10.0\Quiron.Mail.pdb
 C:\Meus Projetos GUI\SGS V_W\Quiron.Mail\Quiron.Mail\obj\Release\net10.0\ref\Quiron.Mail.dll
+C:\Meus Projetos GUI\SGS V_W\Quiron.Mail\Quiron.Mail\obj\Release\net10.0\Quiron.M.1771C708.Up2Date

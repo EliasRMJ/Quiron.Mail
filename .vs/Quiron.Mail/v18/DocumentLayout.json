@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Meus Projetos GUI\\SGS V_W\\Quiron.Mail\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D57B5785-4CD5-4A4D-A3C7-BF356CF2EFEE}|Quiron.Mail\\Quiron.Mail.csproj|c:\\meus projetos gui\\sgs v_w\\quiron.mail\\quiron.mail\\serveremail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D57B5785-4CD5-4A4D-A3C7-BF356CF2EFEE}|Quiron.Mail\\Quiron.Mail.csproj|solutionrelative:quiron.mail\\serveremail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D57B5785-4CD5-4A4D-A3C7-BF356CF2EFEE}|Quiron.Mail\\Quiron.Mail.csproj|c:\\meus projetos gui\\sgs v_w\\quiron.mail\\quiron.mail\\quiron.mail.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D57B5785-4CD5-4A4D-A3C7-BF356CF2EFEE}|Quiron.Mail\\Quiron.Mail.csproj|solutionrelative:quiron.mail\\quiron.mail.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +14,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 11,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,10 +50,6 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
-              "$type": "Bookmark",
               "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
@@ -63,15 +59,16 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ServerEmail.cs",
-              "DocumentMoniker": "C:\\Meus Projetos GUI\\SGS V_W\\Quiron.Mail\\Quiron.Mail\\ServerEmail.cs",
-              "RelativeDocumentMoniker": "Quiron.Mail\\ServerEmail.cs",
-              "ToolTip": "C:\\Meus Projetos GUI\\SGS V_W\\Quiron.Mail\\Quiron.Mail\\ServerEmail.cs",
-              "RelativeToolTip": "Quiron.Mail\\ServerEmail.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAkwAoAAABlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-10T13:57:34.637Z",
-              "EditorCaption": ""
+              "Title": "Quiron.Mail",
+              "DocumentMoniker": "C:\\Meus Projetos GUI\\SGS V_W\\Quiron.Mail\\Quiron.Mail\\Quiron.Mail.csproj",
+              "RelativeDocumentMoniker": "Quiron.Mail\\Quiron.Mail.csproj",
+              "ToolTip": "C:\\Meus Projetos GUI\\SGS V_W\\Quiron.Mail\\Quiron.Mail\\Quiron.Mail.csproj*",
+              "RelativeToolTip": "Quiron.Mail\\Quiron.Mail.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-10T11:34:38.155Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Quiron.Mail"
             }
           ]
         }

@@ -5,7 +5,7 @@
   },
   "projects": {
     "C:\\Meus Projetos GUI\\SGS V_W\\Quiron.Mail\\Quiron.Mail\\Quiron.Mail.csproj": {
-      "version": "1.4.3",
+      "version": "1.5.0",
       "restore": {
         "projectUniqueName": "C:\\Meus Projetos GUI\\SGS V_W\\Quiron.Mail\\Quiron.Mail\\Quiron.Mail.csproj",
         "projectName": "Quiron.Mail",
@@ -27,7 +27,8 @@
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "C:\\Program Files\\dotnet\\library-packs": {},
-          "https://api.nuget.org/v3/index.json": {}
+          "https://api.nuget.org/v3/index.json": {},
+          "https://pkgs.dev.azure.com/em091-svc/55839133-cb2a-4dd5-8b16-37cb8d54d650/_packaging/feed-storage-codes/nuget/v3/index.json": {}
         },
         "frameworks": {
           "net10.0": {
@@ -46,7 +47,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -55,15 +56,15 @@
           "dependencies": {
             "MailKit": {
               "target": "Package",
-              "version": "[4.17.0, )"
+              "version": "[5.1.0, )"
             },
             "Microsoft.Extensions.Configuration.Abstractions": {
               "target": "Package",
-              "version": "[10.0.8, )"
+              "version": "[11.0.1, )"
             },
             "MimeKit": {
               "target": "Package",
-              "version": "[4.17.0, )"
+              "version": "[5.1.0, )"
             },
             "NETCore.MailKit": {
               "target": "Package",
@@ -86,7 +87,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
